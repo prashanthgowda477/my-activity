@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Donezo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">D</div>
+                <div>
+                    <p class="brand-name">Donezo</p>
+                    <p class="brand-text">Task Dashboard</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Tasks</a>
+                <a href="#" class="nav-link">Calendar</a>
+                <a href="#" class="nav-link">Analytics</a>
+                <a href="#" class="nav-link">Team</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logoutButton" class="secondary-button">Logout</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="search" placeholder="Search task" aria-label="Search" />
+                </div>
+                <div class="top-actions">
+                    <button class="icon-button">🔔</button>
+                    <button class="icon-button">✉️</button>
+                    <div class="user-chip">
+                        <span class="avatar">M</span>
+                        <div>
+                            <p class="chip-name" id="userGreetingTop"></p>
+                            <p class="chip-email" id="userEmailTop"></p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="dashboard-header">
+                <div>
+                    <p class="small-label">Dashboard</p>
+                    <h1>Plan, prioritize, and accomplish your tasks with ease.</h1>
+                </div>
+                <div class="action-buttons">
+                    <button class="primary-button">Add Project</button>
+                    <button class="secondary-button">Import Data</button>
+                </div>
+            </section>
+
+            <section class="overview-grid">
+                <article class="stat-card primary-card">
+                    <div class="stat-label">Total Projects</div>
+                    <div class="stat-value">24</div>
+                    <p class="stat-meta">Increased from last month</p>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-label">Ended Projects</div>
+                    <div class="stat-value">10</div>
+                    <p class="stat-meta">Increased from last month</p>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-label">Running Projects</div>
+                    <div class="stat-value">12</div>
+                    <p class="stat-meta">Increased from last month</p>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-label">Pending Project</div>
+                    <div class="stat-value">2</div>
+                    <p class="stat-meta">On discuss</p>
+                </article>
+            </section>
+
+            <section class="content-grid">
+                <div class="panel analytics-panel">
+                    <div class="panel-header">
+                        <h2>Project Analytics</h2>
+                    </div>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar"><span>24%</span></div>
+                        <div class="chart-bar active"><span>56%</span></div>
+                        <div class="chart-bar"><span>38%</span></div>
+                        <div class="chart-bar"><span>72%</span></div>
+                        <div class="chart-bar"><span>60%</span></div>
+                        <div class="chart-bar"><span>42%</span></div>
+                    </div>
+                    <div class="chart-labels">
+                        <span>S</span>
+                        <span>M</span>
+                        <span>T</span>
+                        <span>W</span>
+                        <span>T</span>
+                        <span>F</span>
+                        <span>S</span>
+                    </div>
+                </div>
+                <div class="panel reminders-panel">
+                    <div class="panel-header">
+                        <h2>Reminders</h2>
+                        <button class="ghost-button">+ New</button>
+                    </div>
+                    <div class="reminder-card">
+                        <p class="reminder-title">Meeting with Arc Company</p>
+                        <p class="reminder-time">Time: 02:00 pm - 04:00 pm</p>
+                    </div>
+                    <button class="primary-button full-width">Start Meeting</button>
+                </div>
+            </section>
+
+            <section class="content-grid bottom-grid">
+                <div class="panel team-panel">
+                    <div class="panel-header">
+                        <h2>Team Collaboration</h2>
+                        <button class="ghost-button">Add Member</button>
+                    </div>
+                    <ul class="team-list">
+                        <li><strong>Alexandra Deft</strong><span>Working on GitHub Project Repository</span></li>
+                        <li><strong>Edwin Adenike</strong><span>Working on Integrate User Authentication System</span></li>
+                        <li><strong>Isaac Oluwatemilorun</strong><span>Working on Develop Search and Filter Functionality</span></li>
+                        <li><strong>David Oshodi</strong><span>Working on Responsive Layout for Homepage</span></li>
+                    </ul>
+                </div>
+                <div class="panel progress-panel">
+                    <div class="panel-header">
+                        <h2>Project Progress</h2>
+                    </div>
+                    <div class="progress-chart">
+                        <div class="progress-circle"><span>41%</span></div>
+                        <div class="progress-key">
+                            <div><span class="bullet completed"></span> Completed</div>
+                            <div><span class="bullet in-progress"></span> In Progress</div>
+                            <div><span class="bullet pending"></span> Pending</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel time-panel">
+                    <div class="panel-header">
+                        <h2>Time Tracker</h2>
+                    </div>
+                    <div class="time-card">
+                        <span class="time-value">01:24:08</span>
+                        <div class="time-controls">
+                            <button class="icon-button">⏸</button>
+                            <button class="icon-button">⏺</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

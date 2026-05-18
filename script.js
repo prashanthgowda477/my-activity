@@ -1,18 +1,17 @@
 const defaultUsername = 'ghost';
 const defaultPassword = '1234';
+const loginForm = document.getElementById('loginForm');
+const errorMessage = document.getElementById('errorMessage');
 
-document.getElementById('loginForm').addEventListener('submit', function(e) {
+loginForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    const username = document.getElementById('username').value;
-    const password = document.getElementById('password').value;
-    const errorMessage = document.getElementById('errorMessage');
-    const loginContainer = document.querySelector('.login-container');
-    const successMessage = document.getElementById('successMessage');
+
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value.trim();
 
     if (username === defaultUsername && password === defaultPassword) {
-        errorMessage.textContent = '';
-        loginContainer.style.display = 'none';
-        successMessage.style.display = 'block';
+        localStorage.setItem('loggedInUser', username);
+        window.location.href = 'dashboard.html';
     } else {
         errorMessage.textContent = 'Invalid username or password';
     }
